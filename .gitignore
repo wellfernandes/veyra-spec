@@ -1,0 +1,42 @@
+# Dot-directories (local tooling, IDEs, caches, AI assistants, etc.)
+.local/
+.*/
+!.github/
+
+# Go binaries, test binaries, and coverage reports
+/veyra-spec
+/bin/
+/dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.*
+
+# Go local workspace
+go.work
+go.work.sum
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+
+# OS generated files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor and temporary files
+*.swp
+*.swo
+*.iml
+*~
+*.tmp
+*.bak
+*.log
