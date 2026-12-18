@@ -262,7 +262,7 @@ Isso mantém o núcleo de validação determinístico, testável e independente 
 
 ## Requisitos e dependências
 
-* **Go 1.27.2 ou superior** é necessário para compilar e executar o VeyraSpec.
+* **Go 1.24 ou superior** é necessário para compilar e executar o VeyraSpec.
 * **[`gopkg.in/yaml.v3`](https://pkg.go.dev/gopkg.in/yaml.v3) v3.0.1** faz o parsing e a decodificação de Specifications e Traces em YAML nos adapters. O domínio e o motor de validação não dependem dessa biblioteca.
 
 Todas as outras dependências fazem parte da biblioteca padrão do Go.

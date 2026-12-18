@@ -262,7 +262,7 @@ This keeps the core validation logic deterministic, testable, and independent of
 
 ## Requirements and Dependencies
 
-* **Go 1.27.2 or newer** is required to build and run VeyraSpec.
+* **Go 1.24 or newer** is required to build and run VeyraSpec.
 * **[`gopkg.in/yaml.v3`](https://pkg.go.dev/gopkg.in/yaml.v3) v3.0.1** parses and decodes Specification and Trace YAML in the adapters. The domain and validation engine do not depend on this library.
 
 All other dependencies are part of the Go standard library.
